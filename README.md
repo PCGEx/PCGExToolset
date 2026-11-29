@@ -1,3 +1,9 @@
+<!-- minified-branch-notice -->
+> [!IMPORTANT]
+> **This is a minified branch, generated from [`5.9`](https://github.com/PCGEx/PCGExToolset/tree/5.9) at [`8e54f05`](https://github.com/PCGEx/PCGExToolset/commit/8e54f05c9c062bc76e71d3be31e4e989c0e5991d).** Same code, with each runtime module compiled as one file, which cuts build time and the size of the compiled plugin.
+>
+> Do not commit here: every generation overwrites this branch. Read, patch and open pull requests against `5.9`. Details: [Minified Source](https://pcgex.gitbook.io/pcgex/getting-started/installation/minified-source).
+
 ![UE 5.8](https://img.shields.io/badge/UE-5.8-darkgreen)
 
 <h1 align="center">PCGEx | Toolset</h1>
